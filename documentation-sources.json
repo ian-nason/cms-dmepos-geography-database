@@ -1,0 +1,14 @@
+[
+  {
+    "name": "cms-dictionary.pdf",
+    "url": "https://data.cms.gov/sites/default/files/2025-06/1cf76e4f-1109-4509-aeed-3bc2e8448df8/MUP_DME_RY25_Data-Dictionary_20250617_geor_508.pdf",
+    "bytes": 118889,
+    "sha256": "f003116f805ee701e18f34424f4d33df41579bd41117106a684cfbdcb159c34c"
+  },
+  {
+    "name": "cms-methodology.pdf",
+    "url": "https://data.cms.gov/sites/default/files/2025-06/a837dcf7-3d06-4c1f-8d4a-82ee737b7932/MUP_DME_RY25_Methodology_20250617_508.pdf",
+    "bytes": 319986,
+    "sha256": "d39751c80dd5eb3d3225211fc922b2930ea96375895fe64e50271cf69b08ebf2"
+  }
+]

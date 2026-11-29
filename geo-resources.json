@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "success": true
+  },
+  "data": [
+    {
+      "name": "Medicare DME, Devices & Supplies - by Geography and Service 2024",
+      "fileSize": 9797957,
+      "downloadURL": "https://data.cms.gov/sites/default/files/2026-07/d264f6fd-f327-4e54-9ab7-9132f1395b6b/mup_dme_ry26_p05_v10_dy24_geor.csv"
+    },
+    {
+      "name": "Medicare DME, Devices & Supplies - by Geography and Service Data Dictionary",
+      "fileSize": 118889,
+      "downloadURL": "https://data.cms.gov/sites/default/files/2025-06/1cf76e4f-1109-4509-aeed-3bc2e8448df8/MUP_DME_RY25_Data-Dictionary_20250617_geor_508.pdf"
+    },
+    {
+      "name": "Medicare DME, Devices & Supplies Methodology",
+      "fileSize": 319986,
+      "downloadURL": "https://data.cms.gov/sites/default/files/2025-06/a837dcf7-3d06-4c1f-8d4a-82ee737b7932/MUP_DME_RY25_Methodology_20250617_508.pdf"
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "https://data.cms.gov/data-api/v1/dataset-resources/eb336619-c076-4d78-8aee-1a752e206bfa"
+    }
+  }
+}
